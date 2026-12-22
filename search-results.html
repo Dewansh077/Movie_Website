@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search Results</title>
+
+    <link rel="stylesheet" href="newStyles.css"/>
+    <link rel="icon" href="images/favicon-32x32.png"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Monoton&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/774ca339b0.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <section class="search-results-section">
+
+        <h2 class="movies-heading">Search Results</h2>
+
+        <form action="search-results.html" class="search-box" method="GET">
+            <input
+                type="text"
+                name="search"
+                placeholder="Search Movies/Anime"
+                class="search-input"
+                id="search-input"
+                required
+            />
+            <button type="submit">
+                <i class="fas fa-search"></i>
+            </button>
+        </form>
+
+        <p id="result-message"></p>
+
+        <div class="movies-container" id="results-container">
+        </div>
+
+        <div class="back-home">
+            <a href="index.html">Back to Home</a>
+        </div>
+
+    </section>
+
+    <script src="search.js"></script>
+
+</body>
+</html>
